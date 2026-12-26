@@ -34,7 +34,7 @@
         "!dist/*.map"
     ],
     "engines": {
-        "node": "^22.16.0 || >=24.0.0"
+        "node": "^20.19.0 || ^22.13.0 || >=24"
     },
     "author": {
         "name": "Yusuke Suzuki",

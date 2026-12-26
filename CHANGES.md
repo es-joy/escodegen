@@ -1,5 +1,9 @@
 # CHANGES for `@es-joy/escodegen`
 
+## Unreleased
+
+- fix: support Node ^20.19.0 || ^22.13.0 || >=24
+
 ## 5.0.1
 
 - fix(types): create overloads for `generate`
