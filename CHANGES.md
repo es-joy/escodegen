@@ -1,8 +1,9 @@
 # CHANGES for `@es-joy/escodegen`
 
-## Unreleased
+## 5.0.2
 
 - fix: support Node ^20.19.0 || ^22.13.0 || >=24
+- chore: update jsdoccommen, estree, devDeps.
 
 ## 5.0.1
 
